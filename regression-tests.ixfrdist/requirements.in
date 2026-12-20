@@ -2,8 +2,8 @@
 #  pip-compile --allow-unsafe --generate-hashes-U requirements.in
 
 wheel==0.46.3
-dnspython==2.6.1
+dnspython==2.9.2
 pytest
 https://github.com/PowerDNS/xfrserver/archive/refs/tags/0.1.zip
 requests
-setuptools<82
+setuptools<85
